@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **57** | 12 | 42 | 3 | `2026-12-24` |
+| **58** | 12 | 43 | 3 | `2026-12-25` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (57)
+### DSA (58)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -28,52 +28,53 @@ POTD](./DSA/General/check-for-perfect-number) | [CPP](./DSA/General/check-for-pe
 | 0009 | [Find minimum in Rotated Sorted Array](./DSA/Binary-Search/find-minimum-in-rotated-sorted-array) | [CPP](./DSA/Binary-Search/find-minimum-in-rotated-sorted-array/solution.cpp) | 🟡 Medium | `Binary-Search` | `2026-12-21` |
 | 0010 | [Find missing number](./DSA/Arrays/find-missing-number) | [CPP](./DSA/Arrays/find-missing-number/solution.cpp) | 🟢 Easy | `Arrays` | `2026-10-14` |
 | 0011 | [Find out how many times the array is rotated](./DSA/Binary-Search/find-out-how-many-times-the-array-is-rotated) | [CPP](./DSA/Binary-Search/find-out-how-many-times-the-array-is-rotated/solution.cpp) | 🟡 Medium | `Binary-Search` | `2026-12-22` |
-| 0012 | [Find the repeating and missing number](./DSA/Arrays/find-the-repeating-and-missing-number) | [CPP](./DSA/Arrays/find-the-repeating-and-missing-number/solution.cpp) | 🟡 Medium | `Arrays` | `2026-11-03` |
-| 0013 | [First and last occurrence](./DSA/Binary-Search/first-and-last-occurrence) | [CPP](./DSA/Binary-Search/first-and-last-occurrence/solution.cpp) | 🟡 Medium | `Binary-Search` | `2026-12-18` |
-| 0014 | [Floor and Ceil in Sorted Array](./DSA/Binary-Search/floor-and-ceil-in-sorted-array) | [CPP](./DSA/Binary-Search/floor-and-ceil-in-sorted-array/solution.cpp) | 🟡 Medium | `Binary-Search` | `2026-12-17` |
-| 0015 | [Insertion Sorting](./DSA/Sorting/insertion-sorting) | [CPP](./DSA/Sorting/insertion-sorting/solution.cpp) | 🟡 Medium | `General` | `2026-09-27` |
-| 0016 | [Intersection of two sorted arrays](./DSA/Arrays/intersection-of-two-sorted-arrays) | [CPP](./DSA/Arrays/intersection-of-two-sorted-arrays/solution.cpp) | 🟡 Medium | `Arrays` | `2026-10-16` |
-| 0017 | [Kadane's Algorithm](./DSA/Arrays/kadane's-algorithm) | [CPP](./DSA/Arrays/kadane's-algorithm/solution.cpp) | 🟡 Medium | `Arrays` | `2026-10-30` |
-| 0018 | [Largest Element](./DSA/Arrays/largest-element) | [CPP](./DSA/Arrays/largest-element/solution.cpp) | 🟢 Easy | `Arrays` | `2026-10-06` |
-| 0019 | [Largest Subarray with Sum 0](./DSA/Hashing/largest-subarray-with-sum-0) | [CPP](./DSA/Hashing/largest-subarray-with-sum-0/solution.cpp) | 🟡 Medium | `Hashing` | `2026-12-10` |
-| 0020 | [Leaders in an Array](./DSA/Arrays/leaders-in-an-array) | [CPP](./DSA/Arrays/leaders-in-an-array/solution.cpp) | 🟡 Medium | `Arrays` | `2026-10-18` |
-| 0021 | [Left Rotate Array by K Places](./DSA/Arrays/left-rotate-array) | [CPP](./DSA/Arrays/left-rotate-array/solution.cpp) | 🟡 Medium | `Arrays` | `2026-10-11` |
-| 0022 | [Left Rotate Array by One](./DSA/Arrays/left-rotate-array-by-one) | [CPP](./DSA/Arrays/left-rotate-array-by-one/solution.cpp) | 🟢 Easy | `Arrays` | `2026-10-10` |
-| 0023 | [Linear Search](./DSA/Arrays/linear-search) | [CPP](./DSA/Arrays/linear-search/solution.cpp) | 🟢 Easy | `Arrays` | `2026-10-05` |
-| 0024 | [Longest Consecutive Sequence in an Array](./DSA/Arrays/longest-consecutive-sequence-in-an-array) | [CPP](./DSA/Arrays/longest-consecutive-sequence-in-an-array/solution.cpp) | 🟡 Medium | `Arrays` | `2026-11-10` |
-| 0025 | [Longest subarray with sum K](./DSA/Hashing/longest-subarray-with-sum-k) | [CPP](./DSA/Hashing/longest-subarray-with-sum-k/solution.cpp) | 🟡 Medium | `Hashing` | `2026-12-09` |
-| 0026 | [Lower Bound](./DSA/Binary-Search/lower-bound-) | [CPP](./DSA/Binary-Search/lower-bound-/solution.cpp) | 🟡 Medium | `Binary-Search` | `2026-12-14` |
-| 0027 | [Majority Element-I](./DSA/Arrays/majority-element-i) | [CPP](./DSA/Arrays/majority-element-i/solution.cpp) | 🟡 Medium | `Arrays` | `2026-10-17` |
-| 0028 | [Majority Element-II](./DSA/Arrays/majority-element-ii) | [CPP](./DSA/Arrays/majority-element-ii/solution.cpp) | 🟡 Medium | `Arrays` | `2026-11-02` |
-| 0029 | [Maximum Consecutive Ones](./DSA/Arrays/maximum-consecutive-ones) | [CPP](./DSA/Arrays/maximum-consecutive-ones/solution.cpp) | 🟢 Easy | `Arrays` | `2026-10-08` |
-| 0030 | [Maximum Product Subarray in an Array](./DSA/Arrays/maximum-product-subarray-in-an-array) | [CPP](./DSA/Arrays/maximum-product-subarray-in-an-array/solution.cpp) | 🟡 Medium | `Arrays` | `2026-11-08` |
-| 0031 | [Merge Sorting](./DSA/Sorting/merge-sorting) | [CPP](./DSA/Sorting/merge-sorting/solution.cpp) | 🟡 Medium | `General` | `2026-09-30` |
-| 0032 | [Merge two sorted arrays without extra space](./DSA/Arrays/merge-two-sorted-arrays-without-extra-space) | [CPP](./DSA/Arrays/merge-two-sorted-arrays-without-extra-space/solution.cpp) | 🟡 Medium | `Arrays` | `2026-11-09` |
-| 0033 | [Move Zeros to End](./DSA/Arrays/move-zeros-to-end) | [CPP](./DSA/Arrays/move-zeros-to-end/solution.cpp) | 🟢 Easy | `Arrays` | `2026-10-12` |
-| 0034 | [Next Permutation](./DSA/Arrays/next-permutation) | [CPP](./DSA/Arrays/next-permutation/solution.cpp) | 🟡 Medium | `Arrays` | `2026-11-01` |
-| 0035 | [Pascal's Triangle I](./DSA/Arrays/pascals-triangle-i) | [CPP](./DSA/Arrays/pascals-triangle-i/solution.cpp) | 🟡 Medium | `Arrays` | `2026-10-21` |
-| 0036 | [Pascal's Triangle II](./DSA/Arrays/pascals-triangle-ii) | [CPP](./DSA/Arrays/pascals-triangle-ii/solution.cpp) | 🟡 Medium | `Arrays` | `2026-10-22` |
-| 0037 | [Pascal's Triangle III](./DSA/Arrays/pascals-triangle-iii) | [CPP](./DSA/Arrays/pascals-triangle-iii/solution.cpp) | 🟡 Medium | `Arrays` | `2026-10-23` |
-| 0038 | [Print the matrix in spiral manner](./DSA/Arrays/print-the-matrix-in-spiral-manner) | [CPP](./DSA/Arrays/print-the-matrix-in-spiral-manner/solution.cpp) | 🟡 Medium | `Arrays` | `2026-10-20` |
-| 0039 | [Quick Sorting](./DSA/Sorting/quick-sorting) | [CPP](./DSA/Sorting/quick-sorting/solution.cpp) | 🟡 Medium | `General` | `2026-10-01` |
-| 0040 | [Rearrange array elements by sign](./DSA/Arrays/rearrange-array-elements-by-sign) | [CPP](./DSA/Arrays/rearrange-array-elements-by-sign/solution.cpp) | 🟡 Medium | `Arrays` | `2026-10-19` |
-| 0041 | [Recursive Bubble Sort](./DSA/Sorting/recursive-bubble-sort) | [CPP](./DSA/Sorting/recursive-bubble-sort/solution.cpp) | 🟡 Medium | `Sorting` | `2026-10-02` |
-| 0042 | [Recursive Insertion Sort](./DSA/Sorting/recursive-insertion-sort) | [CPP](./DSA/Sorting/recursive-insertion-sort/solution.cpp) | 🟡 Medium | `Sorting` | `2026-10-03` |
-| 0043 | [Remove duplicates from sorted array](./DSA/Arrays/remove-duplicates-from-sorted-array) | [CPP](./DSA/Arrays/remove-duplicates-from-sorted-array/solution.cpp) | 🟢 Easy | `Arrays` | `2026-10-13` |
-| 0044 | [Reverse Pairs](./DSA/Arrays/reverse-pairs) | [CPP](./DSA/Arrays/reverse-pairs/solution.cpp) | 🔴 Hard | `Arrays` | `2026-11-07` |
-| 0045 | [Rotate matrix by 90 degrees](./DSA/Arrays/rotate-matrix-by-90-degrees) | [CPP](./DSA/Arrays/rotate-matrix-by-90-degrees/solution.cpp) | 🟡 Medium | `Arrays` | `2026-10-24` |
-| 0046 | [Search in rotated sorted array-II](./DSA/Binary-Search/search-in-rotated-sorted-array-2) | [CPP](./DSA/Binary-Search/search-in-rotated-sorted-array-2/solution.cpp) | 🟡 Medium | `Binary-Search` | `2026-12-20` |
-| 0047 | [Search in rotated sorted array-I](./DSA/Binary-Search/search-in-rotated-sorted-array-i) | [CPP](./DSA/Binary-Search/search-in-rotated-sorted-array-i/solution.cpp) | 🟡 Medium | `Binary-Search` | `2026-12-19` |
-| 0048 | [Search insert position](./DSA/Binary-Search/search-insert-position) | [CPP](./DSA/Binary-Search/search-insert-position/solution.cpp) | 🟢 Easy | `Binary-Search` | `2026-12-16` |
-| 0049 | [Search X in sorted array](./DSA/Binary-Search/search-x-in-sorted-array) | [CPP](./DSA/Binary-Search/search-x-in-sorted-array/solution.cpp) | 🟢 Easy | `Binary-Search` | `2026-12-13` |
-| 0050 | [Second Largest Element](./DSA/Arrays/second-largest-element) | [CPP](./DSA/Arrays/second-largest-element/solution.cpp) | 🟢 Easy | `Arrays` | `2026-10-07` |
-| 0051 | [Selection Sort](./DSA/Sorting/selection-sort) | [CPP](./DSA/Sorting/selection-sort/solution.cpp) | 🟡 Medium | `Sorting` | `2026-09-25` |
-| 0052 | [Set Matrix Zeroes](./DSA/Arrays/set-matrix-zeroes) | [CPP](./DSA/Arrays/set-matrix-zeroes/solution.cpp) | 🟡 Medium | `Arrays` | `2026-10-25` |
-| 0053 | [Single element in sorted array](./DSA/Binary-Search/single-element-in-sorted-array) | [CPP](./DSA/Binary-Search/single-element-in-sorted-array/solution.cpp) | 🟡 Medium | `Binary-Search` | `2026-12-23` |
-| 0054 | [Sort an array of 0's 1's and 2's](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's) | [CPP](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's/solution.cpp) | 🟡 Medium | `Arrays` | `2026-10-29` |
-| 0055 | [Two Sum](./DSA/Arrays/two-sum) | [CPP](./DSA/Arrays/two-sum/solution.cpp) | 🟢 Easy | `Arrays` | `2026-10-26` |
-| 0056 | [Union of two sorted arrays](./DSA/Arrays/union-of-two-sorted-arrays) | [CPP](./DSA/Arrays/union-of-two-sorted-arrays/solution.cpp) | 🟡 Medium | `Arrays` | `2026-10-15` |
-| 0057 | [Upper Bound](./DSA/Binary-Search/upper-bound) | [CPP](./DSA/Binary-Search/upper-bound/solution.cpp) | 🟡 Medium | `Binary-Search` | `2026-12-15` |
+| 0012 | [Find square root of a number](./DSA/Binary-Search/find-square-root-of-a-number) | [CPP](./DSA/Binary-Search/find-square-root-of-a-number/solution.cpp) | 🟡 Medium | `Binary-Search` | `2026-12-25` |
+| 0013 | [Find the repeating and missing number](./DSA/Arrays/find-the-repeating-and-missing-number) | [CPP](./DSA/Arrays/find-the-repeating-and-missing-number/solution.cpp) | 🟡 Medium | `Arrays` | `2026-11-03` |
+| 0014 | [First and last occurrence](./DSA/Binary-Search/first-and-last-occurrence) | [CPP](./DSA/Binary-Search/first-and-last-occurrence/solution.cpp) | 🟡 Medium | `Binary-Search` | `2026-12-18` |
+| 0015 | [Floor and Ceil in Sorted Array](./DSA/Binary-Search/floor-and-ceil-in-sorted-array) | [CPP](./DSA/Binary-Search/floor-and-ceil-in-sorted-array/solution.cpp) | 🟡 Medium | `Binary-Search` | `2026-12-17` |
+| 0016 | [Insertion Sorting](./DSA/Sorting/insertion-sorting) | [CPP](./DSA/Sorting/insertion-sorting/solution.cpp) | 🟡 Medium | `General` | `2026-09-27` |
+| 0017 | [Intersection of two sorted arrays](./DSA/Arrays/intersection-of-two-sorted-arrays) | [CPP](./DSA/Arrays/intersection-of-two-sorted-arrays/solution.cpp) | 🟡 Medium | `Arrays` | `2026-10-16` |
+| 0018 | [Kadane's Algorithm](./DSA/Arrays/kadane's-algorithm) | [CPP](./DSA/Arrays/kadane's-algorithm/solution.cpp) | 🟡 Medium | `Arrays` | `2026-10-30` |
+| 0019 | [Largest Element](./DSA/Arrays/largest-element) | [CPP](./DSA/Arrays/largest-element/solution.cpp) | 🟢 Easy | `Arrays` | `2026-10-06` |
+| 0020 | [Largest Subarray with Sum 0](./DSA/Hashing/largest-subarray-with-sum-0) | [CPP](./DSA/Hashing/largest-subarray-with-sum-0/solution.cpp) | 🟡 Medium | `Hashing` | `2026-12-10` |
+| 0021 | [Leaders in an Array](./DSA/Arrays/leaders-in-an-array) | [CPP](./DSA/Arrays/leaders-in-an-array/solution.cpp) | 🟡 Medium | `Arrays` | `2026-10-18` |
+| 0022 | [Left Rotate Array by K Places](./DSA/Arrays/left-rotate-array) | [CPP](./DSA/Arrays/left-rotate-array/solution.cpp) | 🟡 Medium | `Arrays` | `2026-10-11` |
+| 0023 | [Left Rotate Array by One](./DSA/Arrays/left-rotate-array-by-one) | [CPP](./DSA/Arrays/left-rotate-array-by-one/solution.cpp) | 🟢 Easy | `Arrays` | `2026-10-10` |
+| 0024 | [Linear Search](./DSA/Arrays/linear-search) | [CPP](./DSA/Arrays/linear-search/solution.cpp) | 🟢 Easy | `Arrays` | `2026-10-05` |
+| 0025 | [Longest Consecutive Sequence in an Array](./DSA/Arrays/longest-consecutive-sequence-in-an-array) | [CPP](./DSA/Arrays/longest-consecutive-sequence-in-an-array/solution.cpp) | 🟡 Medium | `Arrays` | `2026-11-10` |
+| 0026 | [Longest subarray with sum K](./DSA/Hashing/longest-subarray-with-sum-k) | [CPP](./DSA/Hashing/longest-subarray-with-sum-k/solution.cpp) | 🟡 Medium | `Hashing` | `2026-12-09` |
+| 0027 | [Lower Bound](./DSA/Binary-Search/lower-bound-) | [CPP](./DSA/Binary-Search/lower-bound-/solution.cpp) | 🟡 Medium | `Binary-Search` | `2026-12-14` |
+| 0028 | [Majority Element-I](./DSA/Arrays/majority-element-i) | [CPP](./DSA/Arrays/majority-element-i/solution.cpp) | 🟡 Medium | `Arrays` | `2026-10-17` |
+| 0029 | [Majority Element-II](./DSA/Arrays/majority-element-ii) | [CPP](./DSA/Arrays/majority-element-ii/solution.cpp) | 🟡 Medium | `Arrays` | `2026-11-02` |
+| 0030 | [Maximum Consecutive Ones](./DSA/Arrays/maximum-consecutive-ones) | [CPP](./DSA/Arrays/maximum-consecutive-ones/solution.cpp) | 🟢 Easy | `Arrays` | `2026-10-08` |
+| 0031 | [Maximum Product Subarray in an Array](./DSA/Arrays/maximum-product-subarray-in-an-array) | [CPP](./DSA/Arrays/maximum-product-subarray-in-an-array/solution.cpp) | 🟡 Medium | `Arrays` | `2026-11-08` |
+| 0032 | [Merge Sorting](./DSA/Sorting/merge-sorting) | [CPP](./DSA/Sorting/merge-sorting/solution.cpp) | 🟡 Medium | `General` | `2026-09-30` |
+| 0033 | [Merge two sorted arrays without extra space](./DSA/Arrays/merge-two-sorted-arrays-without-extra-space) | [CPP](./DSA/Arrays/merge-two-sorted-arrays-without-extra-space/solution.cpp) | 🟡 Medium | `Arrays` | `2026-11-09` |
+| 0034 | [Move Zeros to End](./DSA/Arrays/move-zeros-to-end) | [CPP](./DSA/Arrays/move-zeros-to-end/solution.cpp) | 🟢 Easy | `Arrays` | `2026-10-12` |
+| 0035 | [Next Permutation](./DSA/Arrays/next-permutation) | [CPP](./DSA/Arrays/next-permutation/solution.cpp) | 🟡 Medium | `Arrays` | `2026-11-01` |
+| 0036 | [Pascal's Triangle I](./DSA/Arrays/pascals-triangle-i) | [CPP](./DSA/Arrays/pascals-triangle-i/solution.cpp) | 🟡 Medium | `Arrays` | `2026-10-21` |
+| 0037 | [Pascal's Triangle II](./DSA/Arrays/pascals-triangle-ii) | [CPP](./DSA/Arrays/pascals-triangle-ii/solution.cpp) | 🟡 Medium | `Arrays` | `2026-10-22` |
+| 0038 | [Pascal's Triangle III](./DSA/Arrays/pascals-triangle-iii) | [CPP](./DSA/Arrays/pascals-triangle-iii/solution.cpp) | 🟡 Medium | `Arrays` | `2026-10-23` |
+| 0039 | [Print the matrix in spiral manner](./DSA/Arrays/print-the-matrix-in-spiral-manner) | [CPP](./DSA/Arrays/print-the-matrix-in-spiral-manner/solution.cpp) | 🟡 Medium | `Arrays` | `2026-10-20` |
+| 0040 | [Quick Sorting](./DSA/Sorting/quick-sorting) | [CPP](./DSA/Sorting/quick-sorting/solution.cpp) | 🟡 Medium | `General` | `2026-10-01` |
+| 0041 | [Rearrange array elements by sign](./DSA/Arrays/rearrange-array-elements-by-sign) | [CPP](./DSA/Arrays/rearrange-array-elements-by-sign/solution.cpp) | 🟡 Medium | `Arrays` | `2026-10-19` |
+| 0042 | [Recursive Bubble Sort](./DSA/Sorting/recursive-bubble-sort) | [CPP](./DSA/Sorting/recursive-bubble-sort/solution.cpp) | 🟡 Medium | `Sorting` | `2026-10-02` |
+| 0043 | [Recursive Insertion Sort](./DSA/Sorting/recursive-insertion-sort) | [CPP](./DSA/Sorting/recursive-insertion-sort/solution.cpp) | 🟡 Medium | `Sorting` | `2026-10-03` |
+| 0044 | [Remove duplicates from sorted array](./DSA/Arrays/remove-duplicates-from-sorted-array) | [CPP](./DSA/Arrays/remove-duplicates-from-sorted-array/solution.cpp) | 🟢 Easy | `Arrays` | `2026-10-13` |
+| 0045 | [Reverse Pairs](./DSA/Arrays/reverse-pairs) | [CPP](./DSA/Arrays/reverse-pairs/solution.cpp) | 🔴 Hard | `Arrays` | `2026-11-07` |
+| 0046 | [Rotate matrix by 90 degrees](./DSA/Arrays/rotate-matrix-by-90-degrees) | [CPP](./DSA/Arrays/rotate-matrix-by-90-degrees/solution.cpp) | 🟡 Medium | `Arrays` | `2026-10-24` |
+| 0047 | [Search in rotated sorted array-II](./DSA/Binary-Search/search-in-rotated-sorted-array-2) | [CPP](./DSA/Binary-Search/search-in-rotated-sorted-array-2/solution.cpp) | 🟡 Medium | `Binary-Search` | `2026-12-20` |
+| 0048 | [Search in rotated sorted array-I](./DSA/Binary-Search/search-in-rotated-sorted-array-i) | [CPP](./DSA/Binary-Search/search-in-rotated-sorted-array-i/solution.cpp) | 🟡 Medium | `Binary-Search` | `2026-12-19` |
+| 0049 | [Search insert position](./DSA/Binary-Search/search-insert-position) | [CPP](./DSA/Binary-Search/search-insert-position/solution.cpp) | 🟢 Easy | `Binary-Search` | `2026-12-16` |
+| 0050 | [Search X in sorted array](./DSA/Binary-Search/search-x-in-sorted-array) | [CPP](./DSA/Binary-Search/search-x-in-sorted-array/solution.cpp) | 🟢 Easy | `Binary-Search` | `2026-12-13` |
+| 0051 | [Second Largest Element](./DSA/Arrays/second-largest-element) | [CPP](./DSA/Arrays/second-largest-element/solution.cpp) | 🟢 Easy | `Arrays` | `2026-10-07` |
+| 0052 | [Selection Sort](./DSA/Sorting/selection-sort) | [CPP](./DSA/Sorting/selection-sort/solution.cpp) | 🟡 Medium | `Sorting` | `2026-09-25` |
+| 0053 | [Set Matrix Zeroes](./DSA/Arrays/set-matrix-zeroes) | [CPP](./DSA/Arrays/set-matrix-zeroes/solution.cpp) | 🟡 Medium | `Arrays` | `2026-10-25` |
+| 0054 | [Single element in sorted array](./DSA/Binary-Search/single-element-in-sorted-array) | [CPP](./DSA/Binary-Search/single-element-in-sorted-array/solution.cpp) | 🟡 Medium | `Binary-Search` | `2026-12-23` |
+| 0055 | [Sort an array of 0's 1's and 2's](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's) | [CPP](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's/solution.cpp) | 🟡 Medium | `Arrays` | `2026-10-29` |
+| 0056 | [Two Sum](./DSA/Arrays/two-sum) | [CPP](./DSA/Arrays/two-sum/solution.cpp) | 🟢 Easy | `Arrays` | `2026-10-26` |
+| 0057 | [Union of two sorted arrays](./DSA/Arrays/union-of-two-sorted-arrays) | [CPP](./DSA/Arrays/union-of-two-sorted-arrays/solution.cpp) | 🟡 Medium | `Arrays` | `2026-10-15` |
+| 0058 | [Upper Bound](./DSA/Binary-Search/upper-bound) | [CPP](./DSA/Binary-Search/upper-bound/solution.cpp) | 🟡 Medium | `Binary-Search` | `2026-12-15` |
 
 ---
 
